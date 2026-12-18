@@ -36,6 +36,24 @@ public final class TreeRegistry {
                         12,
                         3));
         register(
+            "viridium:giant_sequoia",
+            (notifiesNeighbors) -> createDefaultLargeGenerator(ViriPlants.GIANT_SEQUOIA.getBlocks(), notifiesNeighbors))
+                .withLayout(
+                    SaplingLayout.TWO_BY_TWO,
+                    (notifiesNeighbors) -> new GiantSequoiaTreeGen(
+                        notifiesNeighbors,
+                        ViriPlants.GIANT_SEQUOIA.getBlocks(),
+                        55,
+                        10,
+                        0.70D,
+                        0.30D,
+                        0.20D,
+                        0.10D,
+                        5,
+                        2,
+                        12,
+                        3));
+        register(
             "viridium:pedunculate_oak",
             (notifiesNeighbors) -> createDefaultLargeGenerator(
                 ViriPlants.PEDUNCULATE_OAK.getBlocks(),

@@ -3,7 +3,6 @@ package net.junedev.viridium;
 import java.util.function.Function;
 
 import net.junedev.viridium.blocks.sets.LargeWoodBlockSet;
-import net.junedev.viridium.blocks.sets.SmallTreeBlockSet;
 import net.junedev.viridium.blocks.sets.WoodBlockSet;
 import net.junedev.viridium.blocks.sets.large_tree.AmericanChestnutBlockSet;
 import net.junedev.viridium.blocks.sets.large_tree.BurntLeavesTreeBlockSet;
