@@ -6,6 +6,8 @@ Shorelines within an "Acadia" feature should be jagged and rocky, with cliffs an
 
 Large ponds are also common here.
 
+![](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Acadia_National_Park_02.JPG/1920px-Acadia_National_Park_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20090522002335)
+Image credit PIh1234us on Wikipedia, licensed under the [Creative Commons Attribution-Share Alike 3.0 Unported License](https://creativecommons.org/licenses/by-sa/3.0/deed.en)
 # Native Flora
 
 Lists: 
@@ -16,7 +18,7 @@ https://friendsofacadia.org/acadia-stories/mosses-acadia/
 https://www.nps.gov/acad/learn/nature/lichens.htm
 ### Some highlights:
 
-Common Flowers ([Source][https://www.nps.gov/acad/learn/nature/plants.htm]):
+Common Flowers ([Source](https://www.nps.gov/acad/learn/nature/plants.htm)):
 	Lily-of-the-valley (*Maianthemum canadense*)
 	Bunchberry (*Cornus canadensis*)
 	Goldthread (*Coptis trifolia*)
@@ -25,12 +27,12 @@ Common Flowers ([Source][https://www.nps.gov/acad/learn/nature/plants.htm]):
 	Asters
 	Goldenrods
 
-Carnivorous Plants ([Source][https://www.nps.gov/articles/000/carnivorous-plants-acadia.htm]):
+Carnivorous Plants ([Source](https://www.nps.gov/articles/000/carnivorous-plants-acadia.htm])):
 Both are native to the wetlands/bogs around the park.
 	Round Leaf Sundew (*Drosera roundifolia*)
 	Northern Pitcher Plant (*Sarracenia purpurea*)
 
-Coniferous Trees ([Source][https://www.nps.gov/acad/learn/nature/conifers.htm]):
+Coniferous Trees ([Source](https://www.nps.gov/acad/learn/nature/conifers.htm])):
 	Red Spruce (*Picea rubens*; most common!)
 	White Spruce (*P. glauca*; 2nd most common!)
 	Black Spruce (*P. mariana*; 3rd most common!)
@@ -39,7 +41,7 @@ Coniferous Trees ([Source][https://www.nps.gov/acad/learn/nature/conifers.htm]):
 		Sap makes turpentine and pitch, soap, paint, and varnish
 	Jack Pine (*Pinus banksiana*)
 
-Fungi ([Source][https://www.nps.gov/acad/learn/nature/fungi.htm]):
+Fungi ([Source]([https://www.nps.gov/acad/learn/nature/fungi.htm])):
 	Red-belted polyphores (*Fomitopsis mounceae*)
 	Birch polyphores (*Fomitopsis betulina*)
 	Reishi mushrooms
