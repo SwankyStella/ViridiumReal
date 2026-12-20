@@ -21,7 +21,7 @@ Common Flowers ([Source][https://www.nps.gov/acad/learn/nature/plants.htm]):
 	Bunchberry (*Cornus canadensis*)
 	Goldthread (*Coptis trifolia*)
 	Bluebead Lily (*Clintonia borealis*)
-	Starfloewr (*Trientalis borealis*)
+	Starflower (*Trientalis borealis*)
 	Asters
 	Goldenrods
 
