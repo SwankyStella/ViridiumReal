@@ -40,7 +40,7 @@ Flowers:
 	Elephant Foot Yam (_Amorphophallus paeoniifolius_)
 	Oceanblue Morning Glory (_Ipomoea indica_)
 
-# Native Birds
+# Soundscape (birds etc)
 Sources: https://en.wikipedia.org/wiki/List_of_birds_of_Samoa
 
 There are many native birds, and the manumea/tooth-billed pidgeon would be an auto-include but lacks recordings. Five birds have been highlighted:

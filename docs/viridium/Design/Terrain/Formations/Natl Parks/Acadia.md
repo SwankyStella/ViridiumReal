@@ -7,7 +7,7 @@ Shorelines within an "Acadia" feature should be jagged and rocky, with cliffs an
 Large ponds are also common here.
 
 ![](https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Acadia_National_Park_02.JPG/1920px-Acadia_National_Park_02.JPG?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20090522002335)
-Image credit PIh1234us on Wikipedia, licensed under the [Creative Commons Attribution-Share Alike 3.0 Unported License](https://creativecommons.org/licenses/by-sa/3.0/deed.en)
+Image credit PIh1234us, licensed under the [Creative Commons Attribution-Share Alike 3.0 Unported License](https://creativecommons.org/licenses/by-sa/3.0/deed.en) via [Wikimedia Commons]()
 # Native Flora
 
 Lists: 

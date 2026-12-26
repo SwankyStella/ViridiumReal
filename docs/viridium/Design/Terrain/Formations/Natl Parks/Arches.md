@@ -48,7 +48,7 @@ Grasses:
 	Needle-and-Thread Grass (_Hesperostipa comata_)
 	Blue Grama (_Bouteloua gracilis_)
 	Big Galleta (_Hilaria rigida_)
-# Native Birds
+# Sounds (birds etc)
 List: https://www.nps.gov/arch/learn/nature/birds.htm
 Many more birds are native to Arches, but some have been selected:
 1. Juniper Titmouse (*Baeolophus ridgwayi*)
