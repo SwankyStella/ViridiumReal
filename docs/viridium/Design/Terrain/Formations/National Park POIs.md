@@ -2,7 +2,7 @@
 1.  [[Acadia]]
 2.  [[American Samoa]]
 3. [[Arches]]
-4. Badlands
+4. [[Badlands]]
 5. Big Bend
 6. Biscayne
 7. Black Canyon of the Gunnison
