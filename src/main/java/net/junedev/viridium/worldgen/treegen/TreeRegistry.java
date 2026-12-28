@@ -136,7 +136,7 @@ public final class TreeRegistry {
 
     // TODO create the small tree generator
     private static WorldGenerator createDefaultSmallGenerator(TreeBlockSet blockSet, boolean notifiesNeighbors) {
-        return new DeciduousTreeGen(notifiesNeighbors, blockSet, 8, 4, 0.30D, 2, 4, 8, 6);
+        return new DeciduousTreeGenSmall(notifiesNeighbors, blockSet, 6, 1, 0.70D, 4, 2);
     }
 
     private static WorldGenerator createSeedlingGenerator(TreeBlockSet blockSet, boolean notifiesNeighbors) {

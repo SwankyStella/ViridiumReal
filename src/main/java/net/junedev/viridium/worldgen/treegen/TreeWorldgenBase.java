@@ -322,6 +322,27 @@ public abstract class TreeWorldgenBase extends WorldGenAbstractTree {
         return true;
     }
 
+    public boolean placeRadialSymmetricBranches(int[] start, int length, Block logBlock, World world) {
+
+        int x = start[0];
+        int y = start[1];
+        int z = start[2];
+
+        for (int i = 1; i <= length+1; i++) {
+            int[][] placements = { { x + i, y, z }, { x - i, y, z }, { x, y, z + i }, { x, y, z - i } };
+            for (int j = 0; j < placements.length; j++) {
+                int[] currentPos = placements[j];
+                if (i < length+1) {
+                    placeIfAir(world, currentPos, logBlock, 0); // TODO: Set to appropriate value
+                }
+                else {
+                    placeIfAir(world, currentPos, blockSet.leaves, 1);
+                }
+            }
+        }
+        return true;
+    }
+
     private void placeIfAir(World world, int[] p, Block block, int meta) {
         if (world.isAirBlock(p[0], p[1], p[2])) {
             setBlockAndNotifyAdequately(world, p[0], p[1], p[2], block, meta);
