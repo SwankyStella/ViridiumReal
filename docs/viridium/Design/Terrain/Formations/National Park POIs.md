@@ -19,7 +19,7 @@
 18. Denali
 19. Dry Tortugas
 20. Everglades
-21. Gates of the Arctic
+21. [[Gates of the Arctic]]
 22. ~~Gateway Arch~~
 23. Glacier
 24. Glacier Bay
